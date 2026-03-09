@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lindokuhle Dlomo | Technical Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .tech-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .experience-card { transition: all 0.3s ease; border-left: 4px solid #e2e8f0; }
+        .experience-card:hover { border-left-color: #0ea5e9; background-color: #f8fafc; }
+        .chart-container { position: relative; height: 110px; width: 100%; }
+        .behance-icon { font-family: serif; font-weight: bold; font-size: 1.4rem; line-height: 1; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter text-sky-600">L.DLOMO</span>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-slate-500">
+                <a href="#about" class="hover:text-sky-600">Profile</a>
+                <a href="#experience" class="hover:text-sky-600">History</a>
+                <a href="#skills" class="hover:text-sky-600">Expertise</a>
+                <a href="#contact" class="hover:text-sky-600">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="about" class="tech-gradient text-white py-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-2xl border-4 border-sky-500/30 overflow-hidden shadow-2xl shrink-0">
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/203574099@N03/55128689878/in/dateposted/" title="Gemini_Generated_Image_umc3llumc3llumc3"><img src="https://live.staticflickr.com/65535/55128689878_9c909cd517_w.jpg" width="400" height="400" alt="Gemini_Generated_Image_umc3llumc3llumc3"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>            </div>
+            <div class="flex-1">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Lindokuhle Dlomo</h1>
+                <p class="text-lg text-slate-300 leading-relaxed mb-8">
+                    I’m a dedicated and solutions-driven Technical Support Specialist with over 7 years of experience in IT systems support, Microsoft 365 administration, network configuration, and on-site security system implementation. Proven track record in both technical and operational roles, including sales, inventory management, and POS systems setup.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://drive.google.com/file/d/10gNDAYUQ4b8ZwnsexXkCr1_ONeJCO4fL/view?usp=sharing"> <button class="bg-sky-500 hover:bg-sky-600 px-8 py-3 rounded font-bold transition shadow-lg shadow-sky-500/20">Download CV</button> </a>
+                    <a href="#contact" class="border border-slate-500 hover:bg-white/10 px-8 py-3 rounded font-bold transition">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="experience" class="max-w-6xl mx-auto py-24 px-6">
+        <h2 class="text-3xl font-bold mb-16 flex items-center gap-4">
+            <i data-lucide="activity" class="text-sky-500"></i> Career Growth & Performance
+        </h2>
+
+        <div class="space-y-10">
+            <div class="experience-card bg-white p-8 rounded-r-xl shadow-sm">
+                <div class="flex flex-col md:flex-row justify-between mb-6 gap-6">
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Senior Regional Technical Administrator</h3>
+                            <span class="text-[10px] font-bold text-sky-600 bg-sky-50 px-3 py-1 rounded-full uppercase">Current</span>
+                        </div>
+                        <p class="text-slate-500 font-medium mb-4">Secutel Technologies | March 2025 – Present</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-600">
+                            <li>• Client relationship & Team management</li>
+                            <li>• Software & API testing</li>
+                            <li>• Incident Investigation & Reporting</li>
+                            <li>• System integration & Quality Assurance</li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-56 chart-container">
+                        <canvas id="chartSenior"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card bg-white p-8 rounded-r-xl shadow-sm">
+                <div class="flex flex-col md:flex-row justify-between mb-6 gap-6">
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold">Junior Technical Support</h3>
+                        <p class="text-slate-500 font-medium mb-4">Secutel Technologies | March 2023 – Feb 2025</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-600">
+                            <li>• Sigfox OIT connection & integration</li>
+                            <li>• SecuVeu & SecuTraq configuration</li>
+                            <li>• Biometric system configuration</li>
+                            <li>• MS Dynamics ticket logging</li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-56 chart-container">
+                        <canvas id="chartJunior"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card bg-white p-8 rounded-r-xl shadow-sm">
+                <div class="flex flex-col md:flex-row justify-between mb-6 gap-6">
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold">Project Specialist & Technician</h3>
+                        <p class="text-slate-500 font-medium mb-4">Exon Smart | Nov 2021 – Jan 2023</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-600">
+                            <li>• POS systems set up & Office IT</li>
+                            <li>• Project planning & Budgeting</li>
+                            <li>• Inventory control & On-site security</li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-56 chart-container">
+                        <canvas id="chartExon"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card bg-white p-8 rounded-r-xl shadow-sm">
+                <div class="flex flex-col md:flex-row justify-between mb-6 gap-6">
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold">Sales & Digital Marketing Manager</h3>
+                        <p class="text-slate-500 font-medium mb-4">Pin Point Security | June 2016 – Nov 2021</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-600">
+                            <li>• Managing sales operations & targets</li>
+                            <li>• Web Development & Digital Strategy</li>
+                            <li>• Remote technical support</li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-56 chart-container">
+                        <canvas id="chartPinpoint"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="track-record" class="bg-white py-20 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Performance Track Record</h2>
+                    <p class="text-slate-500">Verified third-party evaluations and mystery shopper results.</p>
+                </div>
+                <div class="flex gap-3">
+                   <a href="https://drive.google.com/file/d/1qsKbIsDoPag9D8MZl8FHOsYgPi_JxYB4/view?usp=sharing"> <button class="flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded text-xs font-bold transition">
+                        <i data-lucide="file-text" class="w-4 h-4"></i> Shopper Report 1
+                    </button></a>
+                   <a href="https://drive.google.com/file/d/1WWADrX4XcAvgzeiuBPZbml29S6L8_ch0/view?usp=sharing"> <button class="flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded text-xs font-bold transition">
+                        <i data-lucide="file-text" class="w-4 h-4"></i> Shopper Report 2
+                    </button></a>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-sky-50 rounded-xl border border-sky-100 text-center">
+                    <div class="text-4xl font-bold text-sky-600 mb-2">100%</div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-sky-800">Net Promoter Score</p>
+                    <p class="text-xs text-sky-600 mt-2">Achieved "Raving Fan" status in mystery shopper audits.</p>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100 text-center">
+                    <div class="text-4xl font-bold text-slate-800 mb-2">98%</div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-slate-600">Consultant Quality</p>
+                    <p class="text-xs text-slate-500 mt-2">Evaluated on technical knowledge and professional advice.</p>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100 text-center">
+                    <div class="text-4xl font-bold text-slate-800 mb-2">100/100</div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-slate-600">Customer Effort</p>
+                    <p class="text-xs text-slate-500 mt-2">Perfect score indicating effortless customer satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="bg-slate-900 text-white py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl font-bold mb-12 border-b border-slate-800 pb-4">Tools & Expertise</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+                <div>
+                    <h4 class="text-sky-500 text-xs font-bold uppercase mb-4 tracking-widest">Technical</h4>
+                    <ul class="text-sm text-slate-400 space-y-2">
+                        <li>Surveillance Installation</li>
+                        <li>Intruder Alarm Systems</li>
+                        <li>Gate & Garage Automation</li>
+                        <li>Home Automation</li>
+                        <li class="pt-2 border-t border-slate-800 text-slate-500 italic text-[10px]">Development & QA</li>
+                        <li>SQL, Python & API Testing</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sky-500 text-xs font-bold uppercase mb-4 tracking-widest">Technical</h4>
+                    <ul class="text-sm text-slate-400 space-y-2">
+                        <li>SQL & C++</li>
+                        <li>Python & Java</li>
+                        <li>HTML/JS/CSS</li>
+                        <li>API Testing</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sky-500 text-xs font-bold uppercase mb-4 tracking-widest">Security</h4>
+                    <ul class="text-sm text-slate-400 space-y-2">
+                        <li>AxxonSoft</li>
+                        <li>Dahua DHSA</li>
+                        <li>Onvif & Paradox</li>
+                        <li>Biometric Systems</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sky-500 text-xs font-bold uppercase mb-4 tracking-widest">Systems</h4>
+                    <ul class="text-sm text-slate-400 space-y-2">
+                        <li>MS Dynamics</li>
+                        <li>Zoho CRM</li>
+                        <li>3CX Telephony</li>
+                        <li>Sage Accounting</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sky-500 text-xs font-bold uppercase mb-4 tracking-widest">Creative</h4>
+                    <ul class="text-sm text-slate-400 space-y-2">
+                        <li>Adobe Photoshop</li>
+                        <li>Illustrator</li>
+                        <li>MS Visio</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sky-500 text-xs font-bold uppercase mb-4 tracking-widest">Creative</h4>
+                    <ul class="text-sm text-slate-400 space-y-2">
+                        <li>MS Word/li>
+                        <li>MD Excel</li>
+                        <li>MS Power Point</li>
+                        <li>MS Access</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-white border-t border-slate-200 py-16 px-6">
+
+        <section id="demos" class="bg-white py-24 px-6 border-t border-slate-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 aspect-video rounded-2xl overflow-hidden shadow-2xl bg-slate-100">
+                   <iframe 
+    class="w-full h-full"
+    src="https://www.youtube.com/embed/C2MrPJbE928?rel=0" 
+    title="Ajax Alarm System Demo" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+</iframe>
+                </div>
+                
+                <div class="w-full md:w-1/2">
+                    <div class="inline-block px-3 py-1 rounded-full bg-sky-50 text-sky-600 text-[10px] font-bold uppercase tracking-widest mb-4">
+                        Hands-on Technical Demo
+                    </div>
+                    <h2 class="text-3xl font-bold mb-6 text-slate-900">Ajax Wireless Security Implementation</h2>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        In this demonstration, I break down the core components of the Ajax wireless ecosystem—including the Hub Plus, MotionCam, and StreetSiren. I walk through the technical integration process, showing how I configure pet-immune sensors and manage multi-system setups via a single interface.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3 text-sm text-slate-700">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-500 shrink-0"></i>
+                            <span>Configuration of Hub Plus with dual-SIM & battery backup redundancy.</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-slate-700">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-500 shrink-0"></i>
+                            <span>Integration of Takex outdoor sensors via wireless transmitters.</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-slate-700">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-500 shrink-0"></i>
+                            <span>App-based device pairing and real-time intruder alert testing.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div>
+                <h3 class="text-2xl font-bold">L. Dlomo</h3>
+                <p class="text-slate-500">Available for technical leadership opportunities.</p>
+                <p class="font-semibold text-sky-600 mt-2">lindokuhlekadlomo@gmail.com</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://x.com/Lindo_d_" class="p-4 bg-slate-50 rounded-full hover:bg-sky-50 transition text-slate-400 hover:text-sky-600"><i data-lucide="twitter"></i></a>
+                <a href="https://www.behance.net/lindokuhledlomo1" class="w-[56px] h-[56px] flex items-center justify-center bg-slate-50 rounded-full hover:bg-sky-50 transition text-slate-400 hover:text-sky-600">
+                    <span class="behance-icon text-2xl font-black">B</span>
+                </a>
+                <a href="https://www.facebook.com/lindokuhle.dlomo.403494/" class="p-4 bg-slate-50 rounded-full hover:bg-sky-50 transition text-slate-400 hover:text-sky-600"><i data-lucide="facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script>
+        lucide.createIcons();
+
+        const barConfig = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false } },
+            scales: { y: { display: false }, x: { grid: { display: false }, ticks: { font: { size: 9 } } } }
+        };
+
+        // 1. Senior Secutel (Bar Chart)
+        new Chart(document.getElementById('chartSenior'), {
+            type: 'bar',
+            data: {
+                labels: ['API', 'Team', 'SLA'],
+                datasets: [{ data: [95, 98, 99], backgroundColor: '#0ea5e9', borderRadius: 4 }]
+            },
+            options: barConfig
+        });
+
+        // 2. Junior Secutel (Line Chart - System Integration focus)
+        new Chart(document.getElementById('chartJunior'), {
+            type: 'line',
+            data: {
+                labels: ['Start', 'Mid', 'End'],
+                datasets: [{ data: [60, 85, 95], borderColor: '#0ea5e9', tension: 0.4, fill: false, pointRadius: 2 }]
+            },
+            options: barConfig
+        });
+
+        // 3. Exon Smart (Radar Chart - Multi-skill focus)
+        new Chart(document.getElementById('chartExon'), {
+            type: 'radar',
+            data: {
+                labels: ['Tech', 'Budget', 'Inventory'],
+                datasets: [{ data: [90, 80, 85], backgroundColor: 'rgba(14, 165, 233, 0.2)', borderColor: '#0ea5e9', borderWidth: 1 }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                scales: { r: { display: false } },
+                plugins: { legend: { display: false } }
+            }
+        });
+
+        // 4. Pin Point (Doughnut - NPS Score focus)
+        new Chart(document.getElementById('chartPinpoint'), {
+            type: 'doughnut',
+            data: {
+                labels: ['NPS', 'Other'],
+                datasets: [{ data: [100, 0], backgroundColor: ['#0ea5e9', '#f1f5f9'], borderWidth: 0 }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                cutout: '75%',
+                plugins: { legend: { display: false } }
+            }
+        });
+
+        lucide.createIcons();
+        
+        // Example Graph for Experience
+        new Chart(document.getElementById('chartSenior'), {
+            type: 'bar',
+            data: {
+                labels: ['API Performance', 'SLA Success', 'Team Quality'],
+                datasets: [{ data: [96, 99, 98], backgroundColor: '#0ea5e9' }]
+            },
+            options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { display: false }, x: { grid: { display: false } } } }
+        });
+
+    </script>
+</body>
+</html>
